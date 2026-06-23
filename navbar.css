@@ -1,0 +1,35 @@
+body{
+    margin:0;
+    padding:0;
+    justify-content:justify;
+    font-family:Arial, Helvetica, sans-serif;
+}
+h2{
+    text-align:center;
+}
+ul{
+    background-color:black;
+    color:white;
+}
+li{
+    background-color:rgb(136, 212, 197);
+    list-style:none;
+    display:inline-block;
+    padding:9px;
+    
+}
+li:hover{
+   background-color:rgb(23, 175, 54);
+   color:white; 
+   padding-left:30px;  
+   transition:0.8s;
+}
+p{
+    margin:12px;
+    text-align:justify;
+
+}
+p::first-letter{
+    font-size:2cm;
+    font-style:italic;
+}
